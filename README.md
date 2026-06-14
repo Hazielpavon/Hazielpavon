@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Haziel Pavon
 
-<!--
-**Hazielpavon/Hazielpavon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student focused on building practical software solutions using C++, Qt, Python and JavaScript.
 
-Here are some ideas to get you started:
+I enjoy creating desktop applications, automation tools, database systems and projects that solve real problems for users and small businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Main Skills
+
+- C++ and Qt desktop development
+- Python automation with Selenium
+- JavaScript web projects
+- Database management systems
+- Object-oriented programming
+- Academic and business-focused software projects
+
+## Featured Projects
+
+- Mini Access Database System
+- Deimos Qt Game
+- Chatee Social App
+- Budget Management System
+- Google Forms Selenium Automation
+- Streaming Platform Prototype
+
+## Current Focus
+
+Improving my portfolio, building cleaner repositories and developing projects related to software, computer repair, PC building and technology services.
