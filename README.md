@@ -1,64 +1,86 @@
-# Hi, I'm Haziel Pavon
+# Hi, I'm Haziel Pavón
 
-I'm a Computer Science student from Honduras, focused on building practical software projects and improving my skills through real academic and personal work.
+**Computer Systems Engineering Student | Founder of Nyvora Technologies | AI-Assisted Software Development**
 
-I enjoy working on projects that combine programming, problem solving, teamwork and useful ideas. Most of my experience comes from university projects where I have worked with desktop applications, basic database systems, games, user interfaces and programming fundamentals.
+I'm based in Tegucigalpa, Honduras. I enjoy turning complex or unclear problems into structured software solutions.
 
-## What I focus on
+My strongest areas are problem decomposition, product thinking, code analysis, debugging, testing and using AI development tools responsibly to accelerate implementation. I treat AI-generated code as a starting point that must be reviewed, tested and validated rather than accepted automatically.
 
-* Desktop applications using C++ and Qt
-* Academic software projects with practical use cases
-* Object-oriented programming
-* Basic database-style systems
-* Game development experiments
-* Team-based projects and idea generation
-* Organizing and improving my code portfolio
-* Technology services, PC building and computer repair ideas
+## Current Work
 
-## Main Projects
+### Nyvora Technologies
 
-### Mini Access Database System
+I founded a startup, Nyvora Technologies, a Honduran technology company focused on building practical software products with regional and international potential.
 
-A C++/Qt desktop project inspired by Microsoft Access.
-This was developed as a team project and helped me improve my understanding of interfaces, data organization, forms, tables and project structure.
+### Nyvora Myke
 
-### Deimos Qt Game
+Myke is a private, enterprise-oriented conversational banking platform designed to integrate with existing financial systems.
 
-A 2D game built with C++ and Qt, including levels, enemies, abilities and gameplay logic.
+My work includes product definition, workflow design, technical requirements, acceptance criteria, conversational testing, failure analysis and validation of AI-assisted implementation.
 
-### Chatee Social App
+A central design principle is that artificial intelligence may interpret a user's request, while deterministic application logic remains responsible for validation, authorization, confirmation and execution.
 
-A C++ desktop social app project with user accounts, contacts, messaging and profile management.
+[Visit Nyvora Technologies](https://nyvoratechnologies.com/)
 
-### Budget Management System
+## Selected Projects
 
-A web-based project focused on managing income, expenses and financial records.
+### [Mini Access Database System](https://github.com/Hazielpavon/project-db-mini-access-system-)
 
-### Qt Music Player
+A team-developed C++ and Qt desktop application inspired by Microsoft Access, with interfaces for organizing and working with tables, forms and structured data.
 
-A desktop application focused on interface design and basic media player functionality.
 
-### Google Forms Selenium Automation
+### [Deimos Qt Game](https://github.com/Hazielpavon/deimos-qt-game)
 
-A guided experiment using Python and Selenium to understand browser automation and form interaction.
-This project helped me explore automation concepts, but my main focus is still desktop applications, academic systems and practical software projects.
+A 2D game developed with C++ and Qt, including multiple levels, enemies, abilities and gameplay systems.
 
-## Current Goal
+### [Chatee Social App](https://github.com/Hazielpavon/chatee-social-app)
 
-I'm currently working on organizing my GitHub portfolio to make it cleaner, more professional and more aligned with my long-term goals in software, technology services, PC building and business-oriented projects.
+A desktop social application developed with C++, featuring user accounts, contacts, messaging and profile management.
 
-## Technologies I have used
+## Technical Foundation
 
-* C++
-* Qt
-* Java
-* JavaScript
-* Python
-* Selenium
-* Git and GitHub
-* Basic database concepts
-* Object-oriented programming
+**Academic and project experience**
 
-## About my work style
+- C++
+- Java
+- Python
+- JavaScript
+- SQL and relational databases
+- Qt
+- Object-oriented programming
+- Data structures and algorithms
+- Operating systems and concurrency fundamentals
 
-I like generating ideas, improving projects step by step and working with others when the project requires it. I focus on finishing what I start, learning from each project and making my work easier to understand for other people.
+**Currently strengthening**
+
+- TypeScript
+- React
+- Node.js
+- REST APIs and OpenAPI
+- Docker
+- Automated testing
+- LLM integrations
+- AI-assisted development workflows
+
+## What I Bring
+
+- Strong problem-solving and analytical ability
+- Ability to break ambiguous requirements into clear implementation steps
+- Experience reviewing, testing and improving code
+- Product-focused thinking beyond isolated programming tasks
+- Fast learning across unfamiliar systems and technologies
+- Technical documentation and structured communication
+- Professional communication in English and Spanish
+- Ownership of projects from initial idea through testing and validation
+
+## Current Direction
+
+I'm currently strengthening my practical knowledge of TypeScript, APIs, automation and applied AI while preparing for remote opportunities involving:
+
+- Applied AI and AI-assisted software development
+- API integrations and automation
+- Technical implementation
+- Product-focused software engineering
+- Full-stack systems
+
+I am especially interested in teams that value problem solving, ownership, fast learning and responsible use of modern AI development tools.
